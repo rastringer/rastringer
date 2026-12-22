@@ -1,6 +1,4 @@
-# Hey, I'm Robin 👋
-
-I'm an **AI Developer Advocate at [Verda](https://verda.com)**, based in the UK.
+**AI Developer Advocate at [Verda](https://verda.com)**, based in the UK.
 
 I build small, readable tools for the parts of AI infrastructure people usually wave their hands at — where latency actually goes in an LLM runtime, which GPU is holding up a collective, and how memory bugs turn into model behaviour. Then I turn what I learn into courses, notebooks and demos.
 
