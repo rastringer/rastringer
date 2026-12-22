@@ -32,8 +32,6 @@ A tiny educational C++20 inference engine that treats **AI safety and security a
 - **[ML with JAX and TPUs](https://rastringer.github.io/turbocharge_ml_jax_tpu/)** — course notebooks on training models on TPUs with JAX.
 - **[Unravelling Superposition](https://rastringer.github.io/unravelling_superposition_book/)** — a short course on interpreting superposition in neural networks.
 - **[Introduction to GPUs and CUDA](https://rastringer.github.io/gpu_cuda_book/)** — GPU architecture and CUDA programming from the ground up.
-- **[PromptCraft](https://rastringer.github.io/promptcraft/)** — from language model prompts to a working prototype in three days.
-
 ---
 
 ## 🧭 What I write about
